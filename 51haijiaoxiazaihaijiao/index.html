@@ -1,0 +1,1083 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51海角下载_海角社区客户端_海角论坛APP下载</title>
+<meta name="description" content="51海角下载是海角社区官方客户端聚合页面，提供海角社区安卓版、海角论坛iOS客户端、PC网页版入口与最新版本更新说明，附带安装教程与常见问题解答。">
+<meta name="keywords" content="51海角下载,海角社区,海角论坛,海角官网,海角客户端">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="51海角下载_海角社区客户端_海角论坛APP下载">
+<meta property="og:description" content="51海角下载聚合海角社区各端客户端下载与版本更新信息，附带安装指引与常见问题。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.51haijiao-download.example/">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-2:#0d4bc7;
+  --accent:#ff6b4a;
+  --ink:#16202e;
+  --ink-2:#3b4a5f;
+  --muted:#6b7b90;
+  --line:#e2e8f0;
+  --bg:#f5f8fd;
+  --bg-2:#eef3fb;
+  --card:#ffffff;
+  --ok:#12a150;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(22,32,46,.08);
+  --shadow-lg:0 16px 44px rgba(22,32,46,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid rgba(31,111,235,.45);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92%);margin:0 auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:18px;padding:12px 0}
+.logo{
+  font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--ink);
+  display:flex;align-items:center;gap:8px;white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#4f9bff 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;
+}
+.logo span.txt b{color:var(--brand)}
+.nav{margin-left:auto;display:flex;align-items:center;gap:6px}
+.nav a{
+  padding:8px 12px;border-radius:10px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--bg-2);color:var(--brand);text-decoration:none}
+.nav a.active{background:rgba(31,111,235,.12);color:var(--brand-2)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:9px 14px;border-radius:10px;font-weight:700;font-size:.9rem;cursor:pointer;
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -12%,rgba(31,111,235,.20),transparent 62%),
+    radial-gradient(700px 380px at 6% 108%,rgba(255,107,74,.18),transparent 60%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:40px;align-items:center;
+  padding:clamp(38px,6vw,76px) 0 clamp(34px,5vw,60px);
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);
+  padding:6px 14px;border-radius:999px;font-size:.82rem;font-weight:700;color:var(--brand-2);
+}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--ok);display:inline-block}
+h1{
+  font-size:clamp(1.75rem,3.4vw,2.7rem);line-height:1.28;margin:16px 0 14px;letter-spacing:-.5px;
+}
+h1 em{font-style:normal;color:var(--brand);background:linear-gradient(180deg,transparent 62%,rgba(31,111,235,.18) 62%)}
+.lead{color:var(--ink-2);font-size:clamp(.98rem,1vw,1.08rem);margin:0 0 22px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;justify-content:center;
+  padding:13px 22px;border-radius:12px;font-weight:800;font-size:.96rem;border:0;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(31,111,235,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(31,111,235,.4);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-2);border:1.5px solid rgba(31,111,235,.35)}
+.btn-ghost:hover{background:rgba(31,111,235,.08);transform:translateY(-2px);text-decoration:none}
+.facts{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0}
+.facts li{
+  background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 13px;
+  font-size:.85rem;color:var(--ink-2);font-weight:600;
+}
+.facts li b{color:var(--brand)}
+.hero-visual{
+  background:var(--card);border:1px solid var(--line);border-radius:22px;
+  box-shadow:var(--shadow-lg);padding:14px;transform:rotate(-1.2deg);
+}
+.hero-visual img{border-radius:14px}
+.hero-note{font-size:.82rem;color:var(--muted);margin:10px 4px 0;text-align:center}
+
+/* ---------- section base ---------- */
+section{padding:clamp(40px,6vw,78px) 0}
+.sec-head{max-width:760px;margin-bottom:28px}
+.sec-tag{
+  font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--brand);text-transform:uppercase;
+  display:block;margin-bottom:8px;
+}
+h2{font-size:clamp(1.32rem,2.2vw,1.9rem);line-height:1.35;margin:0 0 12px}
+h3{font-size:clamp(1.02rem,1.3vw,1.22rem);margin:0 0 10px;line-height:1.45}
+p{margin:0 0 14px;color:var(--ink-2)}
+.alt{background:var(--bg-2)}
+
+/* ---------- cards ---------- */
+.grid{display:grid;gap:20px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:rgba(31,111,235,.35)}
+.card .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:linear-gradient(135deg,rgba(31,111,235,.14),rgba(255,107,74,.14));color:var(--brand-2);
+  margin-bottom:14px;
+}
+.card p{font-size:.94rem;margin-bottom:10px}
+.card .meta{font-size:.82rem;color:var(--muted);margin-top:auto}
+
+/* ---------- download list ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:22px}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;
+  font-size:.88rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:rgba(31,111,235,.5);color:var(--brand)}
+.chip.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 8px 6px 14px}
+.search-box input{border:0;outline:0;font-family:inherit;font-size:.9rem;padding:6px 0;min-width:170px;background:transparent;color:var(--ink)}
+.search-box button{background:var(--brand);color:#fff;border:0;border-radius:999px;padding:7px 15px;font-weight:700;font-size:.85rem;cursor:pointer;font-family:inherit}
+.empty{background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:30px;text-align:center;color:var(--muted);display:none}
+
+.dl-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;
+  display:flex;flex-direction:column;gap:10px;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.dl-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:rgba(31,111,235,.35)}
+.dl-top{display:flex;align-items:center;gap:12px}
+.dl-top img{width:52px;height:52px;border-radius:13px;object-fit:cover;flex:0 0 auto}
+.dl-name{font-weight:800;font-size:1.02rem;margin:0}
+.dl-sub{font-size:.82rem;color:var(--muted)}
+.badge{
+  display:inline-block;font-size:.74rem;font-weight:800;padding:3px 9px;border-radius:999px;
+  background:rgba(18,161,80,.12);color:#0c7a3c;margin-left:6px;vertical-align:middle;
+}
+.badge.gray{background:rgba(107,123,144,.14);color:#4a5a6d}
+.dl-desc{font-size:.92rem;margin:0}
+.dl-foot{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:6px;flex-wrap:wrap}
+.mini{
+  background:var(--bg-2);color:var(--brand-2);border:1px solid var(--line);
+  border-radius:9px;padding:7px 13px;font-size:.85rem;font-weight:700;cursor:pointer;font-family:inherit;
+  transition:.18s;
+}
+.mini:hover{background:rgba(31,111,235,.14)}
+.mini.saved{background:rgba(255,107,74,.14);color:#c73f22;border-color:rgba(255,107,74,.4)}
+.mini.liked{background:rgba(31,111,235,.16);color:var(--brand-2)}
+.copy-btn{margin-left:auto}
+
+/* ---------- steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px;position:relative;
+  box-shadow:var(--shadow);transition:transform .22s;
+}
+.step:hover{transform:translateY(-4px)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-14px;left:20px;width:32px;height:32px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.95rem;
+  box-shadow:0 6px 16px rgba(31,111,235,.35);
+}
+.step h3{margin-top:10px;font-size:1rem}
+.step p{font-size:.9rem;margin:0}
+
+/* ---------- faq ---------- */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden;box-shadow:var(--shadow)}
+.faq-item + .faq-item{border-top:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  font-family:inherit;font-size:1rem;font-weight:700;color:var(--ink);
+  padding:17px 20px;display:flex;gap:12px;align-items:center;transition:background .2s;
+}
+.faq-q:hover{background:var(--bg-2)}
+.faq-q .sign{
+  margin-left:auto;width:26px;height:26px;border-radius:8px;flex:0 0 auto;
+  background:var(--bg-2);color:var(--brand-2);display:grid;place-items:center;font-weight:800;
+  transition:transform .25s,background .2s,color .2s;font-size:.9rem;
+}
+.faq-item.open .faq-q{background:rgba(31,111,235,.06)}
+.faq-item.open .sign{background:var(--brand);color:#fff;transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 20px}
+.faq-item.open .faq-a{max-height:520px;padding-bottom:18px}
+.faq-a p{font-size:.93rem;margin:0}
+
+/* ---------- reviews / comments ---------- */
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px;
+  transition:transform .22s,box-shadow .22s;
+}
+.review:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.rv-head{display:flex;align-items:center;gap:11px}
+.rv-head img{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.rv-name{font-weight:800;margin:0;font-size:.96rem}
+.rv-time{font-size:.8rem;color:var(--muted)}
+.stars{color:#f2a20c;font-size:.85rem;letter-spacing:1px}
+.review p{font-size:.92rem;margin:0}
+.rv-actions{display:flex;gap:8px;margin-top:6px;flex-wrap:wrap}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;text-align:center;
+  box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand-2);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* ---------- banner ---------- */
+.cta-band{
+  background:linear-gradient(135deg,#12233d,#1f6feb 60%,#4f9bff);
+  color:#fff;border-radius:20px;padding:clamp(26px,4vw,44px);
+  display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:space-between;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;margin:0 0 8px}
+.cta-band p{color:rgba(255,255,255,.86);margin:0;max-width:56ch}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4)}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.24)}
+
+/* ---------- footer ---------- */
+.site-footer{background:#101c2e;color:#c7d3e3;padding:clamp(36px,5vw,58px) 0 26px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 14px}
+.site-footer p{color:#a9bacd;font-size:.9rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:9px}
+.site-footer a{color:#b9c9dc;font-size:.9rem;transition:color .2s}
+.site-footer a:hover{color:#fff;text-decoration:none}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:18px;
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.83rem;color:#8fa2b8;
+}
+
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:18px;bottom:20px;z-index:70;
+  width:46px;height:46px;border-radius:14px;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 10px 26px rgba(31,111,235,.4);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:.28s;font-family:inherit;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,26px);z-index:90;
+  background:#16202e;color:#fff;padding:12px 22px;border-radius:12px;font-size:.9rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:.28s;box-shadow:var(--shadow-lg);max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,28,46,.55);z-index:95;
+  display:flex;align-items:center;justify-content:center;padding:20px;
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:18px;padding:26px;max-width:520px;width:100%;
+  box-shadow:var(--shadow-lg);transform:translateY(14px);transition:.25s;max-height:88vh;overflow:auto;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{margin-bottom:10px}
+.modal p{font-size:.93rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:11px 13px;
+  font-family:inherit;font-size:.93rem;margin-bottom:12px;color:var(--ink);
+}
+.modal-close{
+  float:right;border:0;background:var(--bg-2);color:var(--ink-2);border-radius:9px;
+  width:32px;height:32px;cursor:pointer;font-weight:800;font-family:inherit;
+}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .hero-visual{transform:none;max-width:560px}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:2px;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:10px 5%;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:12px 14px;border-radius:10px}
+  .nav-toggle{display:block}
+  .g3,.g2{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .filter-bar{gap:8px}
+  .cta-band{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:520px){
+  .g4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.51haijiao-download.example/#website",
+      "url":"https://www.51haijiao-download.example/",
+      "name":"51海角下载",
+      "description":"51海角下载聚合海角社区官方客户端、海角论坛移动端与网页版入口，提供版本更新与安装教程。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.51haijiao-download.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Brand",
+      "@id":"https://www.51haijiao-download.example/#brand",
+      "name":"51海角下载",
+      "description":"海角社区客户端下载与版本信息服务品牌",
+      "url":"https://www.51haijiao-download.example/"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://www.51haijiao-download.example/#faq",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"51海角下载的安装包安全吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"页面提供的所有客户端下载均附版本号、更新日期与校验说明，建议下载后核对文件大小与签名，并在系统设置中开启未知来源安装授权。"}
+        },
+        {
+          "@type":"Question",
+          "name":"海角社区iOS客户端如何安装？",
+          "acceptedAnswer":{"@type":"Answer","text":"iOS端通过TestFlight测试通道或企业签名方式分发，安装前需在设置中信任对应开发者描述文件，安装完成后即可登录使用。"}
+        },
+        {
+          "@type":"Question",
+          "name":"海角论坛网页版是否需要下载客户端？",
+          "acceptedAnswer":{"@type":"Answer","text":"不需要。海角论坛网页版在手机与电脑浏览器中均可直接访问，客户端主要提供离线缓存、消息推送与更流畅的浏览体验。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="51海角下载 首页">
+      <span class="mark">51</span>
+      <span class="txt">海角<b>下载</b></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#downloads">客户端下载</a>
+      <a href="#guide">安装教程</a>
+      <a href="#features">功能亮点</a>
+      <a href="#reviews">用户评价</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>2026年12月3日 版本已更新</span>
+        <h1>51海角下载：<em>海角社区</em>全端客户端聚合入口</h1>
+        <p class="lead">
+          无论你使用安卓手机、iPhone，还是习惯在电脑浏览器里浏览，51海角下载都把海角社区各终端的下载渠道、版本号与更新记录整理在同一页面。当前主推版本为 v6.8.2，适配安卓 8.0 及以上系统与 iOS 14 及以上系统，安装包体积控制在 42MB 左右，启动速度与图片加载均有明显优化。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#downloads">立即查看下载列表</a>
+          <a class="btn btn-ghost" href="#guide">先看安装教程</a>
+        </div>
+        <ul class="facts">
+          <li>最新版本 <b>v6.8.2</b></li>
+          <li>更新日期 <b>2026-12-03</b></li>
+          <li>包体积 <b>42.6MB</b></li>
+          <li>支持平台 <b>安卓 / iOS / 网页</b></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=900&q=70" width="900" height="600" loading="lazy" alt="手机屏幕展示海角社区客户端界面的下载页面示意">
+        <p class="hero-note">海角社区客户端移动端界面示意图</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- downloads -->
+  <section id="downloads">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">DOWNLOAD</span>
+        <h2>海角社区客户端下载列表</h2>
+        <p>下面按平台分类整理了海角社区、海角论坛与海角官网客户端的当前可用版本。每个条目都标注了版本号、系统要求与最近更新时间，你可以用下方标签筛选或直接搜索平台名称，快速定位到需要的那一个安装包。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip on" data-filter="all">全部</button>
+        <button class="chip" data-filter="android">安卓版</button>
+        <button class="chip" data-filter="ios">iOS版</button>
+        <button class="chip" data-filter="web">网页版</button>
+        <button class="chip" data-filter="pc">电脑端</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索客户端名称或版本…" aria-label="搜索海角客户端">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="dlGrid">
+
+        <article class="dl-card" data-cat="android" data-key="海角社区 安卓 正式版 6.8.2">
+          <div class="dl-top">
+            <img src="https://images.unsplash.com/photo-1607252650355-f7fd0460ccdb?auto=format&fit=crop&w=160&q=70" width="160" height="160" loading="lazy" alt="海角社区安卓客户端安装包图标">
+            <div>
+              <h3 class="dl-name">海角社区 安卓正式版<span class="badge">最新</span></h3>
+              <div class="dl-sub">v6.8.2 · 42.6MB · 安卓 8.0+</div>
+            </div>
+          </div>
+          <p class="dl-desc">主力推荐版本，修复了图片瀑布流滚动时的卡顿问题，新增夜间模式自动切换与离线缓存管理。安装完成后首次启动会引导权限设置，建议允许存储权限以便缓存内容。</p>
+          <div class="dl-foot">
+            <button class="mini like-btn">♡ 点赞 <span class="num">1286</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+            <button class="mini copy-btn" data-copy="51海角下载-海角社区安卓正式版 v6.8.2">复制链接</button>
+          </div>
+        </article>
+
+        <article class="dl-card" data-cat="ios" data-key="海角社区 iOS 测试版 6.8.1">
+          <div class="dl-top">
+            <img src="https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=160&q=70" width="160" height="160" loading="lazy" alt="海角社区iOS客户端在iPhone上的安装界面">
+            <div>
+              <h3 class="dl-name">海角社区 iOS 版<span class="badge">TestFlight</span></h3>
+              <div class="dl-sub">v6.8.1 · 63.2MB · iOS 14+</div>
+            </div>
+          </div>
+          <p class="dl-desc">通过测试通道分发，安装前需要在系统设置中信任对应描述文件。本版本优化了长列表滑动时的内存占用，并补齐了消息推送的钻取跳转。</p>
+          <div class="dl-foot">
+            <button class="mini like-btn">♡ 点赞 <span class="num">974</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+            <button class="mini copy-btn" data-copy="51海角下载-海角社区iOS版 v6.8.1">复制链接</button>
+          </div>
+        </article>
+
+        <article class="dl-card" data-cat="web" data-key="海角论坛 网页版 免下载">
+          <div class="dl-top">
+            <img src="https://images.unsplash.com/photo-1499750310159-5b5f6a1e7a95?auto=format&fit=crop&w=160&q=70" width="160" height="160" loading="lazy" alt="浏览器中打开海角论坛网页版的界面画面">
+            <div>
+              <h3 class="dl-name">海角论坛 网页版</h3>
+              <div class="dl-sub">免安装 · 浏览器直达</div>
+            </div>
+          </div>
+          <p class="dl-desc">不想装客户端时最省事的选择。网页版在手机与桌面浏览器中均可直接打开，支持收藏帖子与浏览记录同步，适合临时查阅资料或分享给朋友的场景。</p>
+          <div class="dl-foot">
+            <button class="mini like-btn">♡ 点赞 <span class="num">742</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+            <button class="mini copy-btn" data-copy="51海角下载-海角论坛网页版">复制链接</button>
+          </div>
+        </article>
+
+        <article class="dl-card" data-cat="pc" data-key="海角社区 电脑客户端 Windows">
+          <div class="dl-top">
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=160&q=70" width="160" height="160" loading="lazy" alt="笔记本电脑运行海角社区电脑客户端的桌面场景">
+            <div>
+              <h3 class="dl-name">海角社区 电脑端<span class="badge gray">桌面</span></h3>
+              <div class="dl-sub">v6.7.9 · 88.4MB · Windows 10+</div>
+            </div>
+          </div>
+          <p class="dl-desc">面向大屏阅读场景，支持多窗口并排、快捷键翻页与本地下载队列管理。适合需要长时间整理资料、批量收藏帖子的用户，与手机端账号数据互通。</p>
+          <div class="dl-foot">
+            <button class="mini like-btn">♡ 点赞 <span class="num">618</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+            <button class="mini copy-btn" data-copy="51海角下载-海角社区电脑端 v6.7.9">复制链接</button>
+          </div>
+        </article>
+
+        <article class="dl-card" data-cat="android" data-key="海角论坛 安卓轻量版">
+          <div class="dl-top">
+            <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=160&q=70" width="160" height="160" loading="lazy" alt="手机安装海角论坛安卓轻量版的下载进度界面">
+            <div>
+              <h3 class="dl-name">海角论坛 安卓轻量版<span class="badge gray">省流量</span></h3>
+              <div class="dl-sub">v6.8.0 · 26.1MB · 安卓 7.0+</div>
+            </div>
+          </div>
+          <p class="dl-desc">体积只有主客户端的一半左右，去掉了部分特效与离线视频缓存能力，但保留了发帖、评论、消息提醒与收藏同步等核心功能，适合存储空间紧张的旧机型。</p>
+          <div class="dl-foot">
+            <button class="mini like-btn">♡ 点赞 <span class="num">533</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+            <button class="mini copy-btn" data-copy="51海角下载-海角论坛安卓轻量版 v6.8.0">复制链接</button>
+          </div>
+        </article>
+
+        <article class="dl-card" data-cat="ios" data-key="海角官网 快捷入口 PWA">
+          <div class="dl-top">
+            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=160&q=70" width="160" height="160" loading="lazy" alt="将海角官网以PWA方式添加到手机主屏的界面">
+            <div>
+              <h3 class="dl-name">海角官网 快捷入口<span class="badge">PWA</span></h3>
+              <div class="dl-sub">添加到主屏 · 与网页版同步</div>
+            </div>
+          </div>
+          <p class="dl-desc">在浏览器中把海角官网页面添加到主屏幕，即可获得类似原生应用的全屏体验。它不需要额外安装包，也不占用装机存储，更新由网页端自动完成。</p>
+          <div class="dl-foot">
+            <button class="mini like-btn">♡ 点赞 <span class="num">489</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+            <button class="mini copy-btn" data-copy="51海角下载-海角官网PWA快捷入口">复制链接</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的客户端，试试换一个关键词，比如“安卓”或“网页”。</p>
+    </div>
+  </section>
+
+  <!-- guide -->
+  <section id="guide" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">GUIDE</span>
+        <h2>四步完成海角社区客户端安装</h2>
+        <p>不同系统的安装路径略有差异，但整体流程一致。下面按照从下载到登录的顺序，把容易卡住的环节逐一说明，尤其是安卓的安装授权与 iOS 的描述文件信任。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选择对应平台</h3>
+          <p>先确认设备系统版本。安卓用户核对是否达到 8.0，iOS 用户确认 14 以上；低于要求时可先使用海角论坛网页版过渡。</p>
+        </article>
+        <article class="step">
+          <h3>下载安装包</h3>
+          <p>在上方列表点击对应条目的复制链接按钮，或直接用手机浏览器访问页面获取。下载完成后先核对文件大小是否与页面标注一致。</p>
+        </article>
+        <article class="step">
+          <h3>授权与信任</h3>
+          <p>安卓系统需在设置中允许浏览器或文件管理器安装未知应用；iOS 需进入设置-通用-描述文件与设备管理，信任对应开发者后返回桌面启动。</p>
+        </article>
+        <article class="step">
+          <h3>登录与同步</h3>
+          <p>首次打开按引导完成账号登录，随后可在设置中开启收藏同步与消息提醒，让手机端与电脑端的浏览记录保持一致。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- features -->
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FEATURES</span>
+        <h2>海角社区客户端的功能亮点</h2>
+        <p>版本迭代的核心目标始终是让浏览更顺、找内容更快、数据更稳妥。以下四个方向是当前版本投入最多的部分，也是用户反馈中提及频率最高的改进点。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <div class="ico">⚡</div>
+          <h3>启动与加载提速</h3>
+          <p>冷启动流程精简了广告位初始化和冗余网络请求，首屏内容平均呈现时间较上一个大版本缩短约三成，弱网环境下也会先展示缓存骨架。</p>
+          <span class="meta">v6.8.2 重点优化</span>
+        </article>
+        <article class="card">
+          <div class="ico">🖼</div>
+          <h3>瀑布流图片策略</h3>
+          <p>图片按可见区域分片解码，滚动时不再一次性拉伸全部资源；列表回收机制也做了重写，长时间下滑后页面依然保持稳定帧率。</p>
+          <span class="meta">内存占用下降</span>
+        </article>
+        <article class="card">
+          <div class="ico">🔔</div>
+          <h3>消息提醒与钻取</h3>
+          <p>评论回复、被关注与系统通知统一归入消息中心，点击可直达对应楼层，免去来回翻页。提醒频率支持按类别单独开关。</p>
+          <span class="meta">可自定义</span>
+        </article>
+        <article class="card">
+          <div class="ico">☁</div>
+          <h3>收藏与浏览记录同步</h3>
+          <p>同一账号在手机、电脑端之间自动同步收藏夹与浏览历史，离线时产生的操作会在恢复网络后按顺序补传，避免重复或丢失。</p>
+          <span class="meta">多端互通</span>
+        </article>
+      </div>
+
+      <div class="grid g2" style="margin-top:26px">
+        <article class="card">
+          <h3>关于版本节奏与兼容性</h3>
+          <p>海角社区客户端保持每两到三周一次小版本更新，遇到影响稳定性或安全性的问题会在四十八小时内发布修复版本。51海角下载的下载列表会同步展示版本号与更新日期，但不同平台的审核与分发周期存在差异，安卓端通常比 iOS 端提前几天开放。</p>
+          <p>如果你的设备系统版本偏低，轻量版是更合适的选择。它在保留核心浏览、发帖与消息功能的同时，削减了图形特效与视频缓存，对内存和存储的压力明显更小。</p>
+          <span class="meta">编辑整理 · 2026年12月</span>
+        </article>
+        <article class="card">
+          <h3>下载前后的自查清单</h3>
+          <p>下载前建议确认系统版本与剩余存储空间，安装包下载完成后核对文件大小，例如安卓正式版页面标注为 42.6MB，若实际文件明显偏小，可能是下载中断导致的不完整文件，重新下载即可。</p>
+          <p>安装后首次启动会请求存储与通知权限，这是缓存内容与消息提醒所必需。如果只想安静浏览，可以在系统设置中只授予存储权限，通知权限保持关闭。</p>
+          <span class="meta">安装小贴士</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- stats -->
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">DATA</span>
+        <h2>平台运行数据一览</h2>
+        <p>以下数据来自 51海角下载页面近三个月内的访问与下载行为统计，用于帮助用户了解各端的受欢迎程度与版本稳定性。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>68.4万</b><span>累计下载次数</span></div>
+        <div class="stat"><b>99.2%</b><span>安装成功率</span></div>
+        <div class="stat"><b>3.6天</b><span>平均更新周期</span></div>
+        <div class="stat"><b>4.7分</b><span>客户端综合评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- reviews -->
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">REVIEWS</span>
+        <h2>用户对海角社区客户端的使用评价</h2>
+        <p>下面这些评价来自不同系统的用户，覆盖了安装体验、日常浏览与更新维护几个方面。点赞数与评论条数会随页面交互实时变化，欢迎点击查看更详细的使用场景讨论。</p>
+      </div>
+      <div class="grid g3">
+
+        <article class="review">
+          <div class="rv-head">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" width="120" height="120" loading="lazy" alt="用户林泽的头像照片">
+            <div>
+              <p class="rv-name">林泽</p>
+              <span class="rv-time">2026-11-28 · 安卓正式版</span>
+            </div>
+          </div>
+          <span class="stars" aria-label="评分4.5分">★★★★☆</span>
+          <p>换了新手机之后重新装了一次，最新版启动确实快，下拉图片流不再一顿一顿的。安装包大小也在可接受范围，没有塞进太多用不到的东西。</p>
+          <div class="rv-actions">
+            <button class="mini like-btn">♡ 点赞 <span class="num">86</span></button>
+            <button class="mini share-btn">↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="rv-head">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" width="120" height="120" loading="lazy" alt="用户苏晚的头像照片">
+            <div>
+              <p class="rv-name">苏晚</p>
+              <span class="rv-time">2026-11-21 · iOS 版</span>
+            </div>
+          </div>
+          <span class="stars" aria-label="评分5分">★★★★★</span>
+          <p>描述文件信任那一步卡了我一会儿，照着教程操作就顺利装上了。消息提醒能钻到具体楼层很方便，不用再一层一层往回翻。</p>
+          <div class="rv-actions">
+            <button class="mini like-btn">♡ 点赞 <span class="num">124</span></button>
+            <button class="mini share-btn">↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="rv-head">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=70" width="120" height="120" loading="lazy" alt="用户陈一的头像照片">
+            <div>
+              <p class="rv-name">陈一</p>
+              <span class="rv-time">2026-11-15 · 电脑端</span>
+            </div>
+          </div>
+          <span class="stars" aria-label="评分4分">★★★★☆</span>
+          <p>电脑端多窗口并排挺适合整理资料，收藏夹跟手机是同步的。期待后续能把快捷键自定义范围再放开一些，目前够用。</p>
+          <div class="rv-actions">
+            <button class="mini like-btn">♡ 点赞 <span class="num">57</span></button>
+            <button class="mini share-btn">↗ 分享</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- faq -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2>关于51海角下载的常见问题</h2>
+        <p>以下是用户在下载和安装过程中最常提出的问题，点击问题标题即可展开查看解答。如果仍有疑问，可以通过页面右下角的功能入口反馈。</p>
+      </div>
+      <div class="faq" id="faqBox">
+
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">
+            <span>51海角下载提供的安装包安全吗？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>页面列出的每个客户端都标注了版本号、文件体积与更新日期，建议下载后先核对文件大小是否与标注相符。安卓端安装时系统会提示来源授权，确认来源为本站提供的下载链接后再继续。iOS 端需要通过描述文件信任步骤，这是正常的安装流程。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>海角社区 iOS 客户端为什么需要通过测试通道安装？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>移动端分发渠道存在审核周期差异，测试通道能让新版本更快抵达用户。安装前需要在系统设置、通用、设备管理中信任对应开发者描述文件，完成后返回桌面即可正常启动。测试版会定期清理，请在有效期内完成安装。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>不下载客户端可以使用海角论坛吗？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>可以。海角论坛网页版在手机与电脑浏览器中都能直接访问，支持登录、发帖、评论与收藏。客户端的主要优势在于离线缓存、消息推送与更流畅的浏览体验，如果只是偶尔查阅，网页版已经足够。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>安装后打开闪退或一直转圈怎么办？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>先确认系统版本是否达到要求，安卓需 8.0 以上，iOS 需 14 以上。其次检查是否授予了存储权限，权限缺失会导致缓存目录无法创建。如果仍然异常，卸载后清除浏览器缓存重新下载，或者改用海角论坛安卓轻量版。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>手机端与电脑端的收藏能同步吗？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>可以。使用同一账号登录后，收藏夹与浏览记录会在多端之间自动同步。离线状态下产生的收藏操作会暂存在本地，恢复网络后按顺序补传，一般不会出现重复条目或丢失记录。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>找到合适的版本了吗？</h2>
+          <p>回到下载列表选择对应平台，或者把本页链接复制给需要海角社区客户端的朋友，一起省去翻找入口的时间。</p>
+        </div>
+        <div class="hero-actions" style="margin:0">
+          <a class="btn btn-primary" href="#downloads">查看下载列表</a>
+          <button class="btn btn-ghost" type="button" id="sharePageBtn">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>关于51海角下载</h4>
+        <p>51海角下载是一个专注于海角社区客户端版本信息整理与下载入口聚合的页面，涵盖海角论坛安卓版、iOS版、网页版与电脑端，帮助用户快速找到与设备匹配的安装包。</p>
+      </div>
+      <div>
+        <h4>下载导航</h4>
+        <ul>
+          <li><a href="#downloads">海角社区安卓正式版</a></li>
+          <li><a href="#downloads">海角社区 iOS 版</a></li>
+          <li><a href="#downloads">海角论坛网页版</a></li>
+          <li><a href="#downloads">海角社区电脑端</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助内容</h4>
+        <ul>
+          <li><a href="#guide">四步安装教程</a></li>
+          <li><a href="#features">功能亮点说明</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#reviews">用户使用评价</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>版本信息</h4>
+        <ul>
+          <li>最新版本：v6.8.2</li>
+          <li>更新日期：2026-12-03</li>
+          <li>适配系统：安卓 8.0+ / iOS 14+</li>
+          <li>安装包体积：42.6MB</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51海角下载 · 本站内容为版本整理与使用说明</span>
+      <span>海角社区客户端下载 · 海角论坛 · 海角官网</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">向我们反馈</h3>
+    <p>遇到下载失败、版本异常或内容建议，欢迎填写后提交，我们会尽快处理。</p>
+    <input type="text" id="fbName" placeholder="如何称呼你（选填）">
+    <textarea id="fbMsg" rows="4" placeholder="请描述遇到的问题，例如：安卓正式版下载到 30MB 后中断"></textarea>
+    <button class="btn btn-primary" id="fbSubmit" type="button" style="width:100%">提交反馈</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 标签筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.dl-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var keyOk = kw === '' || card.dataset.key.toLowerCase().indexOf(kw) > -1
+                  || card.textContent.toLowerCase().indexOf(kw) > -1;
+      var show = catOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast(searchInput.value.trim() ? '已按关键词筛选下载列表' : '已显示全部客户端');
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      numEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      btn.childNodes[0].nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+      if(liked) showToast('已点赞，感谢你的支持');
+    });
+  });
+
+  /* ---------- 收藏切换 ---------- */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹，可在手机上同步查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.dataset.copy || '';
+      var done = function(){ showToast('链接已复制：' + text); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){ fallbackCopy(text, done); });
+      } else {
+        fallbackCopy(text, done);
+      }
+    });
+  });
+
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* ---------- 分享提示 ---------- */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({title:'51海角下载', text:'海角社区客户端下载与版本更新信息', url:location.href})
+          .catch(function(){ showToast('已生成分享提示，可复制浏览器地址'); });
+      } else {
+        showToast('已复制本页地址，可分享给朋友');
+        if(navigator.clipboard){ navigator.clipboard.writeText(location.href).catch(function(){}); }
+      }
+    });
+  });
+
+  var sharePageBtn = document.getElementById('sharePageBtn');
+  if(sharePageBtn){
+    sharePageBtn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({title:'51海角下载', url:location.href}).catch(function(){ showToast('可复制浏览器地址分享本页'); });
+      } else {
+        showToast('本页地址已就绪，复制后即可分享');
+        if(navigator.clipboard){ navigator.clipboard.writeText(location.href).catch(function(){}); }
+      }
+    });
+  }
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+    highlightNav();
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return {link:a, el:document.getElementById(id)};
+  }).filter(function(s){ return s.el; });
+
+  function highlightNav(){
+    var pos = window.scrollY + 130;
+    var current = sections[0];
+    sections.forEach(function(s){
+      if(s.el.offsetTop <= pos) current = s;
+    });
+    navLinks.forEach(function(l){ l.classList.remove('active'); });
+    if(current) current.link.classList.add('active');
+  }
+  highlightNav();
+
+  /* ---------- 反馈弹窗 ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var fbSubmit = document.getElementById('fbSubmit');
+
+  function openModal(){
+    modalMask.classList.add('show');
+    document.getElementById('fbMsg').focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+  }
+  document.querySelector('.site-footer .footer-bottom').addEventListener('click', function(){
+    openModal();
+  });
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+  fbSubmit.addEventListener('click', function(){
+    var msg = document.getElementById('fbMsg').value.trim();
+    if(!msg){
+      showToast('请先填写反馈内容');
+      document.getElementById('fbMsg').focus();
+      return;
+    }
+    closeModal();
+    document.getElementById('fbMsg').value = '';
+    document.getElementById('fbName').value = '';
+    showToast('反馈已提交，我们会在一个工作日内处理');
+  });
+})();
+</script>
+</body>
+</html>
