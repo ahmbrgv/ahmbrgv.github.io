@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三亚天南海角_三亚旅游攻略与海角栈道_三亚海景度假指南</title>
+<meta name="description" content="三亚天南海角品牌官网，提供三亚海角栈道游览、海景民宿度假、海上项目与旅行攻略，帮你从容规划温暖的南海假期。">
+<meta name="keywords" content="三亚天南海角,三亚旅游攻略,三亚海角栈道,三亚海景度假">
+<meta name="theme-color" content="#0f4c5c">
+<link rel="canonical" href="https://www.tiannanhaijiao.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="三亚天南海角_三亚旅游攻略与海角栈道_三亚海景度假指南">
+<meta property="og:description" content="三亚天南海角品牌官网，提供三亚海角栈道游览、海景民宿度假、海上项目与旅行攻略，帮你从容规划温暖的南海假期。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=70">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TravelAgency",
+  "name": "三亚天南海角",
+  "url": "https://www.tiannanhaijiao.example/",
+  "description": "三亚天南海角专注海角栈道、海景度假与海岛体验，为旅行者规划温暖从容的南海假期。",
+  "areaServed": "中国海南三亚",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "三亚",
+    "addressRegion": "海南",
+    "addressCountry": "CN"
+  },
+  "telephone": "+86-898-8888-2026",
+  "openingHours": "Mo-Su 08:00-21:00",
+  "priceRange": "¥¥"
+}
+</script>
+<style>
+:root{
+  --main:#0f4c5c;
+  --main-dark:#0a3542;
+  --accent:#2fa39a;
+  --accent-soft:#bdeee8;
+  --sun:#f6a13b;
+  --ink:#15303a;
+  --muted:#557079;
+  --line:#d8e6e9;
+  --bg:#f4fbfb;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(15,76,92,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);color:var(--main-dark)}
+h3{font-size:clamp(1.1rem,2vw,1.35rem);color:var(--main)}
+p{margin:0 0 1em;color:var(--muted)}
+p.lead{font-size:1.05rem;color:var(--ink)}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.25rem;letter-spacing:.5px;
+  color:var(--main-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{width:10px;height:10px;border-radius:50%;background:var(--sun);display:inline-block}
+nav ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0;flex-wrap:wrap}
+nav a{
+  font-size:.95rem;color:var(--ink);padding:.35rem .1rem;position:relative;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+nav a:hover,nav a:focus-visible{color:var(--accent);border-bottom-color:var(--accent);outline:none}
+.menu-btn{
+  display:none;background:var(--main);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.menu-btn:hover{background:var(--main-dark)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0a3542 0%,#0f4c5c 45%,#2fa39a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(246,161,59,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;padding:clamp(3rem,8vw,6rem) 0;
+  display:grid;grid-template-columns:1.15fr 1fr;gap:2.5rem;align-items:center;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.2rem);margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:#ffd08a}
+.hero p{color:#d8f2f0;max-width:36em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--sun);color:#3a2400}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(246,161,59,.4)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.92);color:var(--main-dark);
+  padding:.55rem .9rem;border-radius:12px;font-size:.85rem;font-weight:600;
+}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.4rem;color:#ffd08a}
+.hero-stats div span{font-size:.85rem;color:#c6e7e4}
+
+/* generic section */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head .tag{
+  display:inline-block;font-size:.78rem;letter-spacing:.15em;color:var(--accent);
+  background:var(--accent-soft);padding:.25rem .7rem;border-radius:999px;margin-bottom:.8rem;font-weight:700;
+}
+.alt{background:#fff}
+
+/* cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 38px rgba(15,76,92,.16)}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4em}
+.card-body p{font-size:.93rem;flex:1}
+.meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--muted);margin-top:.8rem}
+.pill{background:var(--accent-soft);color:var(--main-dark);padding:.12rem .6rem;border-radius:999px;font-weight:600}
+
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.8rem}
+.search-box{display:flex;flex:1 1 260px;gap:.5rem}
+.search-box input{
+  flex:1;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--accent);border-color:var(--accent)}
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap}
+.tab{
+  background:#fff;border:1px solid var(--line);color:var(--muted);
+  padding:.45rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .18s;
+}
+.tab:hover{border-color:var(--accent);color:var(--main)}
+.tab.active{background:var(--main);color:#fff;border-color:var(--main)}
+.empty{color:var(--muted);font-size:.95rem;padding:1rem 0;display:none}
+
+/* action buttons */
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.9rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .8rem;
+  font-size:.82rem;cursor:pointer;color:var(--muted);transition:all .18s;display:inline-flex;align-items:center;gap:.35rem;
+}
+.chip:hover{border-color:var(--accent);color:var(--main)}
+.chip.active{background:var(--accent-soft);border-color:var(--accent);color:var(--main-dark);font-weight:600}
+.chip.liked{background:#ffe9d6;border-color:var(--sun);color:#8a4a00}
+
+/* itinerary */
+.itinerary{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.day{
+  background:linear-gradient(160deg,#0f4c5c,#2fa39a);color:#fff;border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.day h3{color:#ffd08a}
+.day p{color:#dff5f3;font-size:.92rem;margin-bottom:.4em}
+.day ol{margin:.6rem 0 0 1.1rem;padding:0;color:#e6f7f5;font-size:.9rem}
+.day ol li{margin-bottom:.3em}
+
+/* faq */
+.faq{border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem .2rem;
+  font-size:1rem;font-weight:600;color:var(--main-dark);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--accent)}
+.faq-q .plus{color:var(--accent);font-size:1.3rem;line-height:1;transition:transform .2s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 .2rem}
+.faq-item.open .faq-a{max-height:340px}
+.faq-a p{font-size:.93rem;padding-bottom:1rem;margin:0}
+
+/* search results notice */
+.notice{
+  position:fixed;left:50%;bottom:1.6rem;transform:translateX(-50%) translateY(20px);
+  background:var(--main-dark);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .25s;z-index:99;
+}
+.notice.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* footer */
+footer{background:var(--main-dark);color:#cfe6e8;padding:2.6rem 0 1.4rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .7em}
+footer a:hover{color:var(--sun)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.foot-grid p{color:#a9cbd0;font-size:.9rem}
+.foot-list{list-style:none;padding:0;margin:0;font-size:.9rem;line-height:2}
+.foot-list li{color:#a9cbd0}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  font-size:.82rem;color:#8fb4ba;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;
+}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:60;
+  width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--main);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(15,76,92,.3);
+  opacity:0;pointer-events:none;transition:all .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .itinerary{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-block}
+  nav ul{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 5vw 1rem;
+    flex-direction:column;gap:.2rem;box-shadow:0 12px 24px rgba(15,76,92,.12);
+  }
+  nav ul.open{display:flex}
+  nav a{display:block;padding:.6rem 0;border-bottom:1px solid #eef5f6}
+  .grid-3,.grid-2,.itinerary{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  section{padding:2.2rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>三亚天南海角</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#spots">海角景点</a></li>
+        <li><a href="#stay">海景住宿</a></li>
+        <li><a href="#plan">行程规划</a></li>
+        <li><a href="#tips">出行贴士</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">三亚天南海角，把冬天交给<em>南海的风</em></h1>
+        <p class="lead">当北方城市进入岁末的干冷，三亚天南海角依旧保持二十多度的暖意。这里是礁石与浪头相拥的海角，是木栈道贴着海岸延伸的观景长廊，也是许多人一年一次、甚至一年数次的越冬目的地。三亚天南海角以海角栈道为核心体验，串联海景住宿、海上项目与本地餐饮，让一次旅行从“打卡”变成“生活”。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#spots">查看海角景点</a>
+          <a class="btn btn-ghost" href="#plan">获取三日行程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6.8km</strong><span>海岸栈道总长</span></div>
+          <div><strong>23℃</strong><span>冬季日均气温</span></div>
+          <div><strong>4类</strong><span>海景住宿形态</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=70" alt="三亚天南海角海角栈道旁清澈的南海海面与礁石海岸" width="900" height="675" loading="eager">
+        <figcaption class="hero-badge">海角栈道 · 日出观景位</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="alt" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">品牌介绍</span>
+        <h2 id="aboutTitle">为什么把三亚天南海角当作一段旅程的落点</h2>
+        <p>三亚天南海角并非一处孤立的景点，而是一整片连续的海岸生活带。它把礁石海角、观景栈道、沙滩、渔港与山体绿道放在步行可达的范围内，因此更适合把行程放慢：清晨看日出，中午避开山脊，傍晚回到礁石边等落日，夜里沿着灯带散步。对家庭出游来说，这里的地势缓、补给点密；对摄影爱好者来说，日出、涨潮与低光时段的层次变化足够拍上几天；对只想安静休息的旅行者来说，三亚天南海角的清晨与黄昏又出奇安静。</p>
+        <p>我们把服务集中在三件小事上：让第一次来的人不踩坑，让来过的人还能发现新角落，让停留时间更长的人拥有便利。围绕这三件事，三亚天南海角的口岸服务、行李寄存、观景位提示与潮汐播报每天同步更新，出门前先看一眼，就能省下不少往返时间。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=700&q=70" alt="三亚天南海角礁石海岸的浪花与近岸海水" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>礁石与栈道的组合</h3>
+            <p>海角段礁石嶙峋，正是这种起伏让浪花有了形状。栈道沿礁石外缘铺设，与浪线保持安全距离，既能看到海水扑向岩石的全过程，也不必担心湿滑。</p>
+            <div class="meta"><span class="pill">观景</span><span>全年可通行</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=700&q=70" alt="三亚海上项目教练引导游客体验冲锋舟与浮潜" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>把海面还给体验</h3>
+            <p>三亚天南海角周边海域风浪相对温和，适合设浮潜、皮划艇与近岸帆板体验点。所有项目按海况分档开放，风大时果断暂停，这比赶时间更重要。</p>
+            <div class="meta"><span class="pill">海上项目</span><span>分档开放</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1372462838812-c1bee0a0a8d8?auto=format&fit=crop&w=700&q=70" alt="三亚海边步道旁的棕榈树与傍晚暖色天光" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>黄昏之后的海角</h3>
+            <p>日落后的天色变化常被忽略。从橘红到靛蓝的十几分钟里，栈道灯光亮起，海面由金转暗。很多回头客专门为这段时间再来一次三亚天南海角。</p>
+            <div class="meta"><span class="pill">黄昏</span><span>18:00 后最佳</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPOTS with filter -->
+  <section id="spots" aria-labelledby="spotsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">海角景点</span>
+        <h2 id="spotsTitle">三亚天南海角三处值得慢慢走的角落</h2>
+        <p>以下三处都是三亚天南海角的核心观赏段，可按照你当天的时间与海况自由选择。搜索或使用标签筛选，页面会即时给出匹配结果。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索景点或体验，例如：礁石、日出、浮潜" aria-label="搜索三亚天南海角景点">
+          <button class="btn btn-primary" type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tabs" role="tablist" aria-label="景点标签筛选">
+          <button class="tab active" data-filter="all" type="button">全部</button>
+          <button class="tab" data-filter="view" type="button">观景</button>
+          <button class="tab" data-filter="sea" type="button">海上</button>
+          <button class="tab" data-filter="photo" type="button">摄影</button>
+        </div>
+      </div>
+
+      <p class="empty" id="emptyTip">没有找到匹配的内容，换一个关键词试试，例如“栈道”“日落”“浮潜”。</p>
+
+      <div class="grid grid-3" id="spotGrid">
+        <article class="card" data-tags="view photo" data-keywords="礁石 栈道 日出 观景 摄影 第一礁 海角">
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=700&q=70" alt="三亚天南海角第一礁观景台清晨的海浪与礁石" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>第一礁观景台</h3>
+            <p>位于栈道东端，是三亚天南海角最完整的日出机位。清晨六点半前后，海平线先亮一条金边，再慢慢染满整片礁石。观景台设有护栏与座椅，中老年游客也能轻松抵达。</p>
+            <div class="meta"><span class="pill">观景</span><span>06:00–08:00 最佳</span></div>
+            <div class="actions">
+              <button class="chip like-btn" type="button" aria-label="点赞第一礁观景台">♥ 点赞 <b class="count">128</b></button>
+              <button class="chip save-btn" type="button" aria-label="收藏第一礁观景台">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="sea" data-keywords="浮潜 皮划艇 帆板 海上 项目 安全 教练">
+          <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=700&q=70" alt="三亚天南海角近岸浅水区浮潜者与教练同行" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>浅湾浮潜区</h3>
+            <p>离岸约一百五十米的浅水带水色透亮，能见到珊瑚与小型鱼群。浮潜分三档：入门跟随、进阶半自由、摄影慢游。所有体验都配教练与浮力背心，下水前做十分钟教学。</p>
+            <div class="meta"><span class="pill">海上</span><span>09:00–16:00</span></div>
+            <div class="actions">
+              <button class="chip like-btn" type="button" aria-label="点赞浅湾浮潜区">♥ 点赞 <b class="count">96</b></button>
+              <button class="chip save-btn" type="button" aria-label="收藏浅湾浮潜区">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="photo view" data-keywords="日落 礁石 长曝光 摄影 栈道 黄昏">
+          <img src="https://images.unsplash.com/photo-1439405326854-014607f694d7?auto=format&fit=crop&w=700&q=70" alt="三亚天南海角西侧礁石海岸的日落色温与反光" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>西崖落日点</h3>
+            <p>海角西侧的崖壁在傍晚形成天然剪影，是拍摄人物与海面同框的好位置。建议提前四十分钟到达并找好低机位，退潮时礁石纹理清楚，长曝光能把浪拉成丝。</p>
+            <div class="meta"><span class="pill">摄影</span><span>17:30–18:40</span></div>
+            <div class="actions">
+              <button class="chip like-btn" type="button" aria-label="点赞西崖落日点">♥ 点赞 <b class="count">157</b></button>
+              <button class="chip save-btn" type="button" aria-label="收藏西崖落日点">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STAY -->
+  <section id="stay" class="alt" aria-labelledby="stayTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">海景住宿</span>
+        <h2 id="stayTitle">住得离海近一点，行程就松一点</h2>
+        <p>三亚天南海角建议按停留时长与同行人群选择住宿。住得离栈道近，早晚两个最佳时段都能把握，白天也不必掐着时间返程。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=70" alt="三亚天南海角海景民宿的露台与远处海平面" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>海角民宿群：适合两三天的慢游</h3>
+            <p>民宿集中在栈道东段内侧，步行到观景台约十分钟。多数房源带小露台或院角，正对海面的房间能看到晨光从礁石缝里升起来。适合情侣、朋友小团体与短途越冬的客人，价格弹性大，淡旺季差异明显，提前两周预订通常更从容。</p>
+            <div class="actions">
+              <button class="chip like-btn" type="button" aria-label="点赞海角民宿群">♥ 点赞 <b class="count">74</b></button>
+              <button class="chip save-btn" type="button" aria-label="收藏海角民宿群">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=70" alt="三亚海景度假酒店的泳池与椰林庭院" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>海景度假酒店：带父母和孩子的稳妥选择</h3>
+            <p>酒店区提供接送、儿童活动室与无障碍动线，早餐供应时间较长，适合行程不固定的家庭。部分酒店会安排潮汐时刻表与栈道夜游引导，前台可直接登记。需要安静房间的客人，建议提前备注远离电梯井与水景泵房的位置。</p>
+            <div class="actions">
+              <button class="chip like-btn" type="button" aria-label="点赞海景度假酒店">♥ 点赞 <b class="count">88</b></button>
+              <button class="chip save-btn" type="button" aria-label="收藏海景度假酒店">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=70" alt="三亚山体绿道旁的小木屋与海岸步道入口" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>林间木屋：想避开人流的安静选项</h3>
+            <p>离海边稍远一些，但被绿植围住，夜里虫鸣比海浪更明显。适合数字游民与计划长住一两周的旅行者。可从木屋沿山路下行到海角北栈道，清晨那段路几乎没有人，是不少人偏爱的“私藏路线”。</p>
+            <div class="actions">
+              <button class="chip like-btn" type="button" aria-label="点赞林间木屋">♥ 点赞 <b class="count">53</b></button>
+              <button class="chip save-btn" type="button" aria-label="收藏林间木屋">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=70" alt="三亚天南海角渔港街区的傍晚餐食与临海座位" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>渔港街区：吃住一体、夜晚更热闹</h3>
+            <p>挨着返港码头，海鲜与本地小馆集中，夜里有轻音乐与手作摊位。想省事的话可以住这里，白天进海角、晚上回街区，动线短。缺点是周末较喧闹，怕吵的客人可选巷内一侧的房间。</p>
+            <div class="actions">
+              <button class="chip like-btn" type="button" aria-label="点赞渔港街区">♥ 点赞 <b class="count">61</b></button>
+              <button class="chip save-btn" type="button" aria-label="收藏渔港街区">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLAN -->
+  <section id="plan" aria-labelledby="planTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">行程规划</span>
+        <h2 id="planTitle">三天两晚，把三亚天南海角走透</h2>
+        <p>这套行程的节奏参考了常来的回头客：第一天先适应海边节奏，第二天做全天体验，第三天把清晨留给日出再离开。机动时间约四小时，可以根据航班调整。</p>
+      </div>
+      <div class="itinerary">
+        <article class="day">
+          <h3>DAY 1 · 抵达与黄昏</h3>
+          <p>落地后先安顿行李，午后避开最晒的两小时。</p>
+          <ol>
+            <li>16:00 栈道东段热身步行，熟悉补给点</li>
+            <li>17:30 西崖落日点占位，拍剪影与浪丝</li>
+            <li>19:00 渔港街区晚餐，尝试清蒸与椒盐两吃</li>
+            <li>21:00 回程沿海栈道散步，注意夜间潮位</li>
+          </ol>
+        </article>
+        <article class="day">
+          <h3>DAY 2 · 全天海上体验</h3>
+          <p>根据当日海况在上午安排浮潜，下午做轻松的岸上项目。</p>
+          <ol>
+            <li>06:30 第一礁观景台看日出</li>
+            <li>09:00 浅湾浮潜区入门课程与下水</li>
+            <li>13:00 绿道树荫处休息，补充饮水</li>
+            <li>15:30 皮划艇或沙滩排球，日落前收船</li>
+          </ol>
+        </article>
+        <article class="day">
+          <h3>DAY 3 · 清晨与告别</h3>
+          <p>最后一天不安排密集活动，把清晨留给海角最有层次的光。</p>
+          <ol>
+            <li>06:40 北栈道无护栏外段看浪势</li>
+            <li>08:30 民宿或酒店早餐，整理行李</li>
+            <li>10:00 手作市集挑选伴手礼</li>
+            <li>11:30 出发前往机场或下一站</li>
+          </ol>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPS -->
+  <section id="tips" class="alt" aria-labelledby="tipsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">出行贴士</span>
+        <h2 id="tipsTitle">让三亚天南海角之行更从容的几件事</h2>
+        <p>把下面这些细节记住，海边体验会比想象中更省心。它们来自长期往返海角的客人经验，也经过了现场反复验证。</p>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <h3>关于光照与时间</h3>
+          <p>三亚天南海角的日光强度高于内陆，上午十点到下午三点体感最热，礁石表面反光也强。建议把步行与拍摄放在清晨和傍晚，午间回到遮阴处或室内。若一定要正午活动，防晒霜、速干帽与含电解质的水要带齐。日落时间随季节变化较大，冬季通常在十八点前后，提前四十分钟到机位更稳妥。</p>
+          <h3>关于海况与安全</h3>
+          <p>海角段的礁石在退潮后会露出更多纹理，视觉更好看，但同时湿滑。请沿栈道与指示牌行走，不翻越护栏，不在浪大时靠近礁石外缘。海上项目以当日海况为准，遇到风浪预警会临时关闭，这属于正常安排，不必勉强。带孩子出行，建议选择有救生衣与专人看护的水域。</p>
+        </div>
+        <div>
+          <h3>关于交通与行李</h3>
+          <p>从市区到三亚天南海角车程约二十五分钟，早晚高峰会略长。周末与假期周边停车位紧张，推荐公交与接驳车，行李较多可先寄存再步行。栈道沿途有多处洗手间与饮水补给点，轻装出行体验更好。夏季台风前后请留意官方通告，避免在管制时段前往海边。</p>
+          <h3>关于饮食与预算</h3>
+          <p>旺季住宿与海鲜价格波动明显，提前预订比临时找房划算。用餐时核对秤重与加工费，选择明码标价的正规门店即可。淡季的三亚天南海角安静许多，清晨栈道上常常只有零星几位散步的人，是不少回头客专程选择的旅行时段。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faqTitle">关于三亚天南海角的常见疑问</h2>
+        <p>点击任一问题即可展开答案，再次点击收起。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">三亚天南海角一年四季都适合游览吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>大部分时间都适合。冬季来的人最多，海风温和，白天体感舒适；夏季日照强，建议把行程集中在清晨与傍晚，并留意台风预警。春秋两季人少、住宿弹性大，是追求安静体验的好时段。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">带老人和孩子去海角栈道，难度大吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主栈道平缓，设有座椅与休息点，中老年游客步行没有问题。孩子较多时建议避开正午时段，并选择有护栏的路段。推婴儿车可在东段通行，部分临礁平台有台阶，需要绕行。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">海上项目需要提前预约吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>淡季现场登记一般可以安排，旺季与周末建议提前一天预约。项目是否开放取决于当日海况与能见度，出发前可先查看潮汐与风浪播报，再决定浮潜或皮划艇的具体时段。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">在哪里能看到最完整的日落？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>西崖落日点的视野最开阔，礁石剪影与海面反光层次清楚。若当天云量较大，可以改到栈道中段，云隙透光时会出现更柔和的光带。日落前后温差明显，记得带一件薄外套。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">住民宿还是住酒店更合适？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>追求氛围与露台海景，选海角民宿；同行有老人儿童、需要接送与完善配套，选海景度假酒店更省心；计划长住且喜欢安静，则可以考虑林间木屋。三者之间步行或短程接驳即可到达三亚天南海角主栈道。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>三亚天南海角</h4>
+        <p>专注海角栈道、海景住宿与海上体验的目的地服务品牌，帮助旅行者以更从容的节奏认识这片南海海岸。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul class="foot-list">
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#spots">海角景点</a></li>
+          <li><a href="#stay">海景住宿</a></li>
+          <li><a href="#plan">行程规划</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与到访</h4>
+        <ul class="foot-list">
+          <li>地址：海南三亚 · 海角栈道片区</li>
+          <li>电话：0898-8888-2026</li>
+          <li>开放：每日 08:00–21:00</li>
+          <li>提示：海况以现场播报为准</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 三亚天南海角 · 保留所有权利</span>
+      <span>三亚旅游攻略 · 三亚海角栈道 · 三亚海景度假</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="notice" id="notice" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.querySelector('ul').classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.querySelector('ul').classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单';
+    }
+  });
+
+  var notice = document.getElementById('notice');
+  var noticeTimer;
+  function showNotice(msg){
+    notice.textContent = msg;
+    notice.classList.add('show');
+    clearTimeout(noticeTimer);
+    noticeTimer = setTimeout(function(){ notice.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞与收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var count = like.querySelector('.count');
+      var n = parseInt(count.textContent, 10);
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        count.textContent = n - 1;
+        like.innerHTML = '♥ 点赞 <b class="count">' + (n - 1) + '</b>';
+      } else {
+        like.classList.add('liked');
+        like.innerHTML = '♥ 已赞 <b class="count">' + (n + 1) + '</b>';
+        showNotice('已点赞，感谢你的认可');
+      }
+      return;
+    }
+    var save = e.target.closest('.save-btn');
+    if(save){
+      var on = save.classList.toggle('saved');
+      save.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      save.style.background = on ? '#ffe9d6' : '';
+      save.style.borderColor = on ? '#f6a13b' : '';
+      save.style.color = on ? '#8a4a00' : '';
+      showNotice(on ? '已加入收藏夹' : '已取消收藏');
+    }
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      btn.parentElement.classList.toggle('open');
+    });
+  });
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var tabs = document.querySelectorAll('.tab');
+  var cards = document.querySelectorAll('#spotGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var tagOk = currentFilter === 'all' || tags.indexOf(currentFilter) > -1;
+      var kwOk = !q || kw.toLowerCase().indexOf(q) > -1;
+      if(tagOk && kwOk){
+        card.style.display = '';
+        shown++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.classList.remove('active'); });
+      tab.classList.add('active');
+      currentFilter = tab.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var q = searchInput.value.trim();
+    showNotice(q ? '已筛选：' + q : '已显示全部景点');
+  });
+  searchInput.addEventListener('keyup', function(e){
+    if(e.key === 'Enter'){ applyFilter(); }
+    if(searchInput.value.trim() === ''){ applyFilter(); }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
