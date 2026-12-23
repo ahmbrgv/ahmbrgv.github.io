@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鸣海影院_城市高端观影体验_沉浸式巨幕影厅</title>
+<meta name="description" content="鸣海影院提供巨幕影厅、杜比全景声、VIP包场与会员观影服务，在线选座购票便捷，打造城市沉浸式观影体验。">
+<meta name="keywords" content="鸣海影院,巨幕影厅,在线选座,观影体验,会员购票,包场观影">
+<meta name="author" content="鸣海影院">
+<meta name="theme-color" content="#0f2a3d">
+<meta property="og:title" content="鸣海影院_城市高端观影体验_沉浸式巨幕影厅">
+<meta property="og:description" content="鸣海影院提供巨幕影厅、杜比全景声、VIP包场与会员观影服务，在线选座购票便捷，打造城市沉浸式观影体验。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0e5c6b;
+  --brand-deep:#0a3c47;
+  --brand-light:#2ea0b0;
+  --accent:#e8a13a;
+  --accent-soft:#f6d9a6;
+  --ink:#12232b;
+  --ink-soft:#3d545e;
+  --line:#d6e3e7;
+  --bg:#f5f9fa;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(10,60,71,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-light)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-soft);color:var(--ink)}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.32rem;font-weight:800;letter-spacing:.04em;color:var(--brand-deep);
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+  box-shadow:0 4px 12px rgba(14,92,107,.35);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .9rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.site-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-soft);transition:.25s;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--brand);color:#fff}
+.site-nav a.active{background:var(--accent-soft);color:var(--brand-deep);font-weight:600}
+.header-cta{
+  background:var(--accent);color:#3a2500;font-weight:700;padding:.5rem 1.05rem;
+  border-radius:999px;font-size:.92rem;white-space:nowrap;transition:.25s;
+}
+.header-cta:hover{background:#d5891f;color:#2c1b00}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0a3c47 0%,#0e5c6b 55%,#146d7e 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(232,161,58,.28),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;display:grid;
+  grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:4rem 0 3.6rem;
+}
+.hero h1{font-size:clamp(1.85rem,3.6vw,2.85rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.02em}
+.hero h1 span{color:var(--accent-soft)}
+.hero p{color:#d8e9ec;font-size:1.03rem;margin:0 0 1.6rem;max-width:34rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;
+  font-size:.96rem;transition:.25s;border:2px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#3a2500}
+.btn-primary:hover{background:#f0b355;color:#3a2500;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--accent-soft);line-height:1.3}
+.hero-stats div span{font-size:.85rem;color:#b9d4d9}
+.hero-media{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-media img{aspect-ratio:16/11;object-fit:cover}
+
+/* ===== Sections ===== */
+section{padding:3.6rem 0}
+.section-head{margin-bottom:2rem;max-width:46rem}
+.section-head h2{
+  font-size:clamp(1.4rem,2.4vw,1.95rem);margin:0 0 .6rem;color:var(--brand-deep);
+  line-height:1.35;
+}
+.section-head h2::after{
+  content:"";display:block;width:3.2rem;height:4px;border-radius:4px;margin-top:.6rem;
+  background:linear-gradient(90deg,var(--accent),var(--brand-light));
+}
+.section-head p{color:var(--ink-soft);margin:0;font-size:.98rem}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Feature grid */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 4px 14px rgba(10,60,71,.05);
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand-deep)}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.card .ico{
+  width:2.7rem;height:2.7rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e7f3f5,#cfe8ec);color:var(--brand);font-size:1.25rem;
+  margin-bottom:.7rem;
+}
+
+/* Filter bar */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;transition:.25s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  flex:1 1 240px;min-width:200px;display:flex;align-items:center;gap:.5rem;
+  border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem;background:#fff;
+}
+.search-box input{
+  border:0;outline:0;flex:1;font-size:.94rem;background:transparent;color:var(--ink);
+  font-family:inherit;padding:.2rem 0;
+}
+.search-box input::placeholder{color:#8fa6ae}
+.filter-hint{font-size:.88rem;color:var(--ink-soft);margin:0 0 1.1rem}
+
+/* Movie / screen cards */
+.screens{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.screen-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s;
+}
+.screen-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.screen-card .thumb{position:relative;overflow:hidden}
+.screen-card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.screen-card:hover .thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(10,60,71,.86);color:#fff;
+  font-size:.76rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.03em;
+}
+.screen-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.screen-body h3{margin:0;font-size:1.06rem;color:var(--brand-deep)}
+.screen-body p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.meta-row{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.8rem;color:var(--brand)}
+.meta-row span{background:#eaf4f6;border-radius:6px;padding:.12rem .5rem}
+.card-actions{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.34rem .78rem;font-size:.83rem;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.32rem;transition:.22s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand-light);color:var(--brand)}
+.icon-btn.liked{background:#fdecec;border-color:#f0a9a9;color:#c0392b}
+.icon-btn.saved{background:#eef7e9;border-color:#a8d79a;color:#3d7a2a}
+.empty-msg{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;display:none;
+}
+
+/* Experience split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split-media img{aspect-ratio:4/3;object-fit:cover}
+.split h2{font-size:clamp(1.4rem,2.2vw,1.9rem);color:var(--brand-deep);margin:0 0 .8rem}
+.split p{color:var(--ink-soft);font-size:.97rem;margin:0 0 .9rem}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.check-list li{padding-left:1.7rem;position:relative;font-size:.95rem;color:var(--ink-soft)}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand-light);font-weight:800;
+}
+
+/* Timeline / schedule */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand-light);
+  border-radius:12px;padding:.95rem 1.1rem;display:flex;gap:1rem;flex-wrap:wrap;
+  transition:.25s;
+}
+.timeline li:hover{border-left-color:var(--accent);box-shadow:0 6px 18px rgba(10,60,71,.08)}
+.time-tag{
+  font-weight:800;color:var(--brand);font-size:.95rem;min-width:5.2rem;
+  font-variant-numeric:tabular-nums;
+}
+.timeline .tl-title{font-weight:700;color:var(--brand-deep);font-size:.98rem}
+.timeline .tl-desc{font-size:.9rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:60rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.15rem;
+  font-size:1rem;font-weight:700;color:var(--brand-deep);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f2f8f9}
+.faq-q .plus{color:var(--brand-light);font-size:1.25rem;transition:transform .3s;flex:0 0 auto}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;
+  padding:0 1.15rem;color:var(--ink-soft);font-size:.94rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.15rem 1.1rem}
+
+/* Reviews */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.review .stars{color:var(--accent);letter-spacing:.1em;font-size:.95rem}
+.review p{font-size:.94rem;color:var(--ink-soft);margin:.6rem 0 .9rem}
+.review .who{font-size:.86rem;font-weight:700;color:var(--brand-deep)}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#0a3c47,#0e5c6b);color:#fff;
+  border-radius:22px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 20px 45px rgba(10,60,71,.25);
+}
+.cta-band h2{margin:0 0 .7rem;font-size:clamp(1.35rem,2.4vw,1.85rem);color:#fff}
+.cta-band p{color:#cfe4e8;margin:0 auto 1.5rem;max-width:40rem;font-size:.97rem}
+.cta-band .btn-primary:hover{transform:translateY(-2px)}
+
+/* Footer */
+.site-footer{background:#0b2730;color:#b9d2d8;padding:2.6rem 0 1.4rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;margin:0 0 .6rem;color:#9fbfc6}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#b9d2d8;font-size:.88rem}
+.site-footer a:hover{color:var(--accent-soft)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7f9ea6;
+}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;
+  transition:.3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(10,60,71,.35);opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-light)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:3rem 0 2.8rem}
+  .grid-3,.screens,.reviews{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .header-inner{flex-wrap:wrap}
+  .nav-toggle{display:inline-block}
+  .site-nav{
+    flex-basis:100%;display:none;margin-top:.4rem;
+    border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem}
+  .site-nav a{padding:.6rem .8rem;border-radius:10px}
+  .header-cta{order:2}
+  section{padding:2.6rem 0}
+  .grid-3,.grid-2,.screens,.reviews{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  .cta-band{padding:2rem 1.2rem}
+  .timeline li{flex-direction:column;gap:.35rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"MovieTheater",
+  "name":"鸣海影院",
+  "description":"鸣海影院提供巨幕影厅、杜比全景声、VIP包场与会员观影服务，打造城市沉浸式观影体验。",
+  "url":"https://www.minghai-cinema.example/",
+  "telephone":"400-800-1260",
+  "priceRange":"¥¥",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"海韵路88号影城广场5层",
+    "addressLocality":"青岛",
+    "addressRegion":"山东",
+    "postalCode":"266000",
+    "addressCountry":"CN"
+  },
+  "openingHours":"Mo-Su 09:00-02:00",
+  "amenityFeature":[
+    {"@type":"LocationFeatureSpecification","name":"杜比全景声","value":true},
+    {"@type":"LocationFeatureSpecification","name":"激光巨幕","value":true},
+    {"@type":"LocationFeatureSpecification","name":"VIP包场","value":true}
+  ],
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"3216"}
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="鸣海影院首页">
+      <span class="logo-mark" aria-hidden="true">鸣</span>鸣海影院
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#screens">影厅矩阵</a></li>
+        <li><a href="#experience">观影体验</a></li>
+        <li><a href="#schedule">今日排片</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#service">会员服务</a></li>
+      </ul>
+    </nav>
+    <a href="#screens" class="header-cta">在线选座购票</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">鸣海影院，把每一场电影都变成<span>临海的沉浸式夜晚</span></h1>
+        <p>从激光巨幕到杜比全景声，从智享座椅到主题包场，鸣海影院以影厅硬件、声学调校与观影礼仪三重标准，重新定义城市观影体验。在线选座、会员购票、包场预约均可一站式完成。</p>
+        <div class="hero-actions">
+          <a href="#screens" class="btn btn-primary">查看影厅与场次</a>
+          <a href="#service" class="btn btn-ghost">了解会员权益</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>特色影厅</span></div>
+          <div><strong>4K</strong><span>激光巨幕</span></div>
+          <div><strong>4.8</strong><span>观众评分</span></div>
+          <div><strong>09:00-02:00</strong><span>全年营业</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=80" alt="鸣海影院巨幕影厅内观众就座观影的场景" width="1000" height="688" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="screens" aria-labelledby="screens-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="screens-title">鸣海影院影厅矩阵</h2>
+        <p>十二种银幕规格，对应十二种观影情绪。用标签筛选或直接搜索影厅名称，快速找到适合本次观影的鸣海影院空间。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部影厅</button>
+        <button class="chip" data-filter="giant">巨幕</button>
+        <button class="chip" data-filter="audio">全景声</button>
+        <button class="chip" data-filter="vip">VIP</button>
+        <button class="chip" data-filter="family">亲子</button>
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label for="screenSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索影厅</label>
+          <input type="search" id="screenSearch" placeholder="搜索影厅名称或关键词，如：激光、情侣" autocomplete="off">
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint">当前显示全部影厅，共 6 个精选空间。</p>
+
+      <div class="screens" id="screenList">
+        <article class="screen-card" data-cat="giant audio">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=80" alt="鸣海影院海澜巨幕厅的激光放映银幕与阶梯座位" width="800" height="500" loading="lazy">
+            <span class="badge">激光巨幕</span>
+          </div>
+          <div class="screen-body">
+            <h3>海澜巨幕厅</h3>
+            <p>26 米激光巨幕搭配 4K 双机放映，画面亮度均匀，适合科幻与动作大片。</p>
+            <div class="meta-row"><span>巨幕</span><span>全景声</span><span>约 420 座</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <b>0</b></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="screen-card" data-cat="audio">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=80" alt="鸣海影院声浪全景声厅的环绕音响与暗场观影环境" width="800" height="500" loading="lazy">
+            <span class="badge">杜比全景声</span>
+          </div>
+          <div class="screen-body">
+            <h3>声浪全景声厅</h3>
+            <p>64 声道全景声系统，屋顶与侧墙共布 48 只扬声器，声像定位精准。</p>
+            <div class="meta-row"><span>全景声</span><span>2K</span><span>约 180 座</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <b>0</b></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="screen-card" data-cat="vip">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=80" alt="鸣海影院星海VIP厅的宽大皮质座椅与独立放置区" width="800" height="500" loading="lazy">
+            <span class="badge">VIP 尊享</span>
+          </div>
+          <div class="screen-body">
+            <h3>星海 VIP 厅</h3>
+            <p>电动可调座椅、独立小桌与静音送餐，适合纪念日与小型包场。</p>
+            <div class="meta-row"><span>VIP</span><span>可包场</span><span>约 40 座</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <b>0</b></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="screen-card" data-cat="giant vip">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=80" alt="鸣海影院潮汐情侣厅的双人沙发座椅与暖色环境光" width="800" height="500" loading="lazy">
+            <span class="badge">情侣专座</span>
+          </div>
+          <div class="screen-body">
+            <h3>潮汐情侣厅</h3>
+            <p>双人宽体沙发座椅，座椅间距 1.4 米，观影区与通道分区更安静。</p>
+            <div class="meta-row"><span>VIP</span><span>情侣</span><span>约 60 座</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <b>0</b></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="screen-card" data-cat="family">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1615986201152-7686a4867f30?auto=format&fit=crop&w=800&q=80" alt="鸣海影院亲子影厅的低矮座椅与柔和照明环境" width="800" height="500" loading="lazy">
+            <span class="badge">亲子友好</span>
+          </div>
+          <div class="screen-body">
+            <h3>贝壳亲子厅</h3>
+            <p>儿童坐垫、防滑通道与低照度环境灯，观影期间音量做了柔和处理。</p>
+            <div class="meta-row"><span>亲子</span><span>低音量</span><span>约 90 座</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <b>0</b></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="screen-card" data-cat="audio vip">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=800&q=80" alt="鸣海影院导演厅的放映控制区与舒适观影座位" width="800" height="500" loading="lazy">
+            <span class="badge">艺术放映</span>
+          </div>
+          <div class="screen-body">
+            <h3>导演厅</h3>
+            <p>常设艺术电影与修复版放映，配导演映后交流座位，声音返送专业。</p>
+            <div class="meta-row"><span>艺术片</span><span>映后谈</span><span>约 70 座</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <b>0</b></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-msg" id="emptyMsg">没有找到匹配的鸣海影院影厅，请换个关键词试试，例如「巨幕」「亲子」。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="alt-bg" aria-labelledby="exp-title">
+    <div class="wrap split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=900&q=80" alt="鸣海影院放映厅内整齐排列的座椅与银幕前的光影氛围" width="900" height="675" loading="lazy">
+      </div>
+      <div>
+        <h2 id="exp-title">在鸣海影院，观影体验被拆解成四个可控细节</h2>
+        <p>很多人记住一部电影，是因为某一帧画面、某一次音效，或者那一刻身旁安静的氛围。鸣海影院把观影体验拆成画面、声音、座椅与礼仪四层，逐项校准，让每一次入场都稳定可预期。</p>
+        <p>放映前 15 分钟调校亮度与色温，全景声厅每日做一次声压校准；座椅采用 62 分贝以下的静音电机，通道与观影区做材料分层，减少走动声与回响。</p>
+        <ul class="check-list">
+          <li>激光放映：亮度更均匀，暗部细节保留更完整。</li>
+          <li>声学校准：每日测声压，控制片头与对白动态。</li>
+          <li>座椅工程：1.15 米排距，久坐腰部仍有支撑。</li>
+          <li>观影礼仪：开场慢速提示，散场分区导流。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule" aria-labelledby="schedule-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="schedule-title">12 月 3 日鸣海影院排片与活动</h2>
+        <p>每日 09:00 更新排片。以下为当日重点场次与现场活动，场次时间可能因影片密钥与影厅调度微调，请以购票页面实时信息为准。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <span class="time-tag">09:40</span>
+          <span>
+            <span class="tl-title">海澜巨幕厅 · 早场科幻放映</span><br>
+            <span class="tl-desc">早场票价会员享 8 折，含 15 分钟开场前影厅导览，适合亲子与影迷提前入场。</span>
+          </span>
+        </li>
+        <li>
+          <span class="time-tag">13:30</span>
+          <span>
+            <span class="tl-title">导演厅 · 修复版展映与映后谈</span><br>
+            <span class="tl-desc">放映结束后 20 分钟映后交流，现场设提问环节，购票页面可预约留座。</span>
+          </span>
+        </li>
+        <li>
+          <span class="time-tag">16:20</span>
+          <span>
+            <span class="tl-title">声浪全景声厅 · 声音主题场</span><br>
+            <span class="tl-desc">开场前播放全景声演示片段，直观感受 64 声道系统的声像移动。</span>
+          </span>
+        </li>
+        <li>
+          <span class="time-tag">19:00</span>
+          <span>
+            <span class="tl-title">星海 VIP 厅 · 主题包场咨询开放</span><br>
+            <span class="tl-desc">当日开放 19:00—21:00 时段包场咨询，含饮品小食套餐与专属入场通道。</span>
+          </span>
+        </li>
+        <li>
+          <span class="time-tag">21:30</span>
+          <span>
+            <span class="tl-title">潮汐情侣厅 · 深夜场</span><br>
+            <span class="tl-desc">深夜场设置静音提示与散场分流，地铁末班后提供叫车指引牌。</span>
+          </span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="service" class="alt-bg" aria-labelledby="service-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="service-title">鸣海影院会员服务与观影攻略</h2>
+        <p>购票、选座、包场、退改签，会员权益覆盖一次观影的全流程。下面四个模块整理了最常被咨询的问题。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎟️</div>
+          <h3>在线选座与购票</h3>
+          <p>支持实时座位图选座，锁定座位后 15 分钟内完成支付即可保留；多人观影可按排连续选座，系统自动推荐视线更佳的中后排区域。会员购票自动叠加折扣，无需额外领券。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🍿</div>
+          <h3>小食与饮品</h3>
+          <p>卖品区提供现爆爆米花、热饮与便携小食，VIP 厅支持静音送餐到座位。观影区禁止携带气味浓烈的外带食品，影厅入口设有免费寄存柜，方便存放行李与雨具。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎉</div>
+          <h3>包场与团体观影</h3>
+          <p>生日会、求婚、企业团建、校园社团放映均可包场。星海 VIP 厅与导演厅支持定制片头字幕与主题布置，需提前 3 个工作日预约，包场时段与影片版权可分开确认。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">💳</div>
+          <h3>会员卡与积分</h3>
+          <p>会员卡分银海、蓝海、深海三档，对应购票折扣、优先选座与生日场赠票权益。每次观影累计积分，可兑换卖品套餐、包场抵扣或影厅限定的观影纪念票根。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="reviews-title">观众对鸣海影院的真实评价</h2>
+        <p>来自购票平台与会员回访的观影反馈，按影厅体验、座椅舒适度与小食服务三个维度整理。</p>
+      </div>
+      <div class="reviews">
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>海澜巨幕厅的亮度确实不一样，看科幻片暗部细节没糊成一片。排距也够，前面有人起身不用侧身让。</p>
+          <div class="who">— 会员 陈女士</div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>带小孩去的贝壳亲子厅，音量做过处理，孩子没被吓到。座椅高度和护栏对小朋友很友好。</p>
+          <div class="who">— 观众 周先生</div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="四星半评价">★★★★☆</div>
+          <p>声浪全景声厅的声音定位做得很细，雨声和脚步声的方向感清晰。周末场次建议提前两天选座。</p>
+          <div class="who">— 影迷 林同学</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">鸣海影院常见问题</h2>
+        <p>点击问题即可展开查看说明。若仍有疑问，可到影城服务台或拨打客服电话咨询。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">购票后可以退改签吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">开场前 2 小时以上可在购票页面申请退票或改签，按平台规则收取少量手续费；会员积分购买的场次支持改签同期场次。已开场或已核销的订单不支持退改。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何预约包场或团体观影？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议提前 3 个工作日联系影城，说明人数、期望影厅与时段。工作人员会给出可选片源、时段报价与布置方案，确认后支付定金即锁定场次。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">影厅内可以携带外带食品吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以携带无异味、无汤汁的小食，气味浓烈的食品请留在寄存区。VIP 厅可提前预订小食套餐并选择静音送餐，不影响其他观众。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">儿童观影有身高限制吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">1.2 米以下儿童可免票但不单独占座，需由成人陪同入场；贝壳亲子厅提供儿童坐垫，建议为儿童单独选座以保证观影空间。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">会员积分如何查询与兑换？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">购票页面「我的会员」可查看余额与积分明细。积分可在卖品区或包场抵扣时使用，兑换限定版纪念票根需在映后 7 日内到服务台办理。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="cta-title">选一场好电影，从一个合适的座位开始</h2>
+        <p>鸣海影院全年 09:00 至次日 02:00 营业，支持在线选座、会员购票与包场预约。把这一页转发给同行的人，一起挑影厅、挑场次、挑座位。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a href="#screens" class="btn btn-primary">开始选座购票</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>鸣海影院</h3>
+        <p>城市沉浸式观影空间，以激光巨幕、全景声与稳定服务，让每一场电影都值得记住。</p>
+        <p>地址：海韵路 88 号影城广场 5 层<br>客服：400-800-1260<br>营业：09:00 — 次日 02:00</p>
+      </div>
+      <div>
+        <h3>影厅导航</h3>
+        <ul>
+          <li><a href="#screens">海澜巨幕厅</a></li>
+          <li><a href="#screens">声浪全景声厅</a></li>
+          <li><a href="#screens">星海 VIP 厅</a></li>
+          <li><a href="#screens">贝壳亲子厅</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观影服务</h3>
+        <ul>
+          <li><a href="#service">在线选座购票</a></li>
+          <li><a href="#service">包场与团体观影</a></li>
+          <li><a href="#service">会员积分兑换</a></li>
+          <li><a href="#schedule">今日排片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助中心</h3>
+        <ul>
+          <li><a href="#faq">退改签规则</a></li>
+          <li><a href="#faq">儿童观影须知</a></li>
+          <li><a href="#faq">卖品与寄存</a></li>
+          <li><a href="#reviews">观众评价</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 鸣海影院 版权所有</span>
+      <span>本页信息更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Active nav on scroll */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    return id && id.length > 1 ? document.querySelector(id) : null;
+  });
+  function syncNav(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(sec,i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){
+      a.classList.toggle('active', i === idx);
+    });
+  }
+
+  /* Filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#screenList .screen-card'));
+  var searchInput = document.getElementById('screenSearch');
+  var hint = document.getElementById('filterHint');
+  var emptyMsg = document.getElementById('emptyMsg');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cats = (card.getAttribute('data-cat') || '') + ' all';
+      var text = card.textContent.toLowerCase();
+      var okCat = cats.indexOf(currentFilter) !== -1;
+      var okKw = kw === '' || text.indexOf(kw) !== -1;
+      var visible = okCat && okKw;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyMsg.style.display = shown === 0 ? 'block' : 'none';
+    var label = currentFilter === 'all' ? '全部影厅' : '筛选影厅';
+    hint.textContent = (kw ? '关键词「' + searchInput.value.trim() + '」下，' : '')
+      + '当前显示' + label + '，共 ' + shown + ' 个空间。';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* Like & save */
+  cards.forEach(function(card){
+    var like = card.querySelector('.like-btn');
+    var save = card.querySelector('.save-btn');
+    if(like){
+      like.addEventListener('click', function(){
+        var numEl = like.querySelector('b');
+        var liked = like.classList.toggle('liked');
+        var n = parseInt(numEl.textContent, 10) || 0;
+        n = liked ? n + 1 : Math.max(0, n - 1);
+        numEl.textContent = n;
+        like.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+        showToast(liked ? '已为这个影厅点赞' : '已取消点赞');
+      });
+    }
+    if(save){
+      save.addEventListener('click', function(){
+        var saved = save.classList.toggle('saved');
+        save.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '已加入收藏，可在会员中心查看' : '已取消收藏');
+      });
+    }
+  });
+
+  /* FAQ accordion */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* Share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, text: '鸣海影院观影体验', url: location.href})
+        .then(function(){ showToast('分享已打开'); })
+        .catch(function(){ showToast('分享已取消，可点击复制链接'); });
+    } else {
+      showToast('已生成分享提示：请复制链接发给朋友');
+    }
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  });
+
+  var ticking = false;
+  function onScroll(){
+    if(!ticking){
+      window.requestAnimationFrame(function(){
+        toTop.classList.toggle('show', window.scrollY > 520);
+        syncNav();
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+
+  applyFilter();
+  syncNav();
+})();
+</script>
+</body>
+</html>
